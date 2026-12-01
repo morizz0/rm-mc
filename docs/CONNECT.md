@@ -145,6 +145,8 @@ exist). If you do not see **Add custom MCP server**, your plan or workspace sett
 
 Use the same prompts in Claude or ChatGPT (merchant runs on your computer, rm/mc fetches it):
 
+> If paid steps end as `unconfirmed` → `failed`, the public test facilitator is the cause, not rm/mc: see [KNOWN-ISSUES.md](KNOWN-ISSUES.md).
+
 | # | Say to the AI | Expected |
 |---|---|---|
 | a | "Get me the quote from http://localhost:4021/quote, maximum 0.05 USDC." | Paid automatically. The AI shows the quote and a transaction link. |
