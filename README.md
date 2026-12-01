@@ -131,6 +131,12 @@ Dashboard: **http://localhost:3000/dashboard** — the password is `ADMIN_PASSWO
 
 ## Demo walkthrough
 
+> **Known issue (December 2026):** the demo merchant settles payments through the free public test facilitator
+> `https://x402.org/facilitator`. Its gas wallet has repeatedly run out of test ETH. Then rm/mc signs correctly
+> (the facilitator answers `verify: valid`), but settlement fails and the payment ends as `unconfirmed` → `failed`
+> after a few minutes; no money moves. This is not an rm/mc bug — retry later, or point the demo merchant to another
+> testnet facilitator with `FACILITATOR_URL` in `.env`. The merchant terminal shows the exact reason.
+
 With terminals 1 and 2 running:
 
 | Try | Command (terminal 3) | Expected |
