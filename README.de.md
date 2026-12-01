@@ -2,6 +2,9 @@
 
 > ## ⚠️ Nur Testnetz. Nicht geprüft (kein Audit). Nicht mit echtem Geld benutzen.
 
+> **Bekanntes Problem:** Der kostenlose öffentliche Test-Zahlungsdienst kann Demo-Zahlungen derzeit nicht ausführen.
+> Regeln, Freigaben und MCP-Werkzeuge funktionieren trotzdem. [Details (Englisch) →](docs/KNOWN-ISSUES.md)
+
 **rm/mc ist ein Türsteher für das Geld von KI-Agenten.** Eine KI (z. B. Claude oder ChatGPT) darf über den
 MCP-Server von rm/mc kleine Beträge bezahlen – aber nur innerhalb der Regeln, die *du* festlegst:
 

@@ -5,6 +5,9 @@
 [![CI](https://github.com/morizz0/rm-mc/actions/workflows/ci.yml/badge.svg)](https://github.com/morizz0/rm-mc/actions/workflows/ci.yml)
 License: [FSL-1.1-ALv2](LICENSE.md) (becomes Apache-2.0 two years after each release) · [Deutsch](README.de.md)
 
+> ⚠️ **Known issue:** the free public test facilitator currently fails to settle demo payments. Rules, approvals and
+> the MCP tools still work. [Details and workarounds →](docs/KNOWN-ISSUES.md)
+
 **An approval and rules layer for payments made by AI agents.**
 An AI agent (for example Claude or ChatGPT) may pay small amounts through rm/mc's MCP server, but only
 within rules that *you* set. Larger amounts are paid only after you tap "Yes, pay" on your phone.
@@ -131,11 +134,7 @@ Dashboard: **http://localhost:3000/dashboard** — the password is `ADMIN_PASSWO
 
 ## Demo walkthrough
 
-> **Known issue (December 2026):** the demo merchant settles payments through the free public test facilitator
-> `https://x402.org/facilitator`. Its gas wallet has repeatedly run out of test ETH. Then rm/mc signs correctly
-> (the facilitator answers `verify: valid`), but settlement fails and the payment ends as `unconfirmed` → `failed`
-> after a few minutes; no money moves. This is not an rm/mc bug — retry later, or point the demo merchant to another
-> testnet facilitator with `FACILITATOR_URL` in `.env`. The merchant terminal shows the exact reason.
+> If demo payments end as `unconfirmed` → `failed`, see the [known issue with the public test facilitator](docs/KNOWN-ISSUES.md).
 
 With terminals 1 and 2 running:
 
