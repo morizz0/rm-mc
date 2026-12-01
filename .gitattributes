@@ -1,0 +1,4 @@
+# Consistent line endings for everyone (Windows, macOS, Linux)
+* text=auto eol=lf
+*.png binary
+*.ico binary

@@ -1,0 +1,22 @@
+name: Feature request
+description: An idea to make rm/mc more useful.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the situation, e.g. "my agent needs to pay for X, but …"
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+    validations:
+      required: true
+  - type: textarea
+    id: safety
+    attributes:
+      label: Could this weaken safety?
+      description: rm/mc must never let an agent change rules or approve itself. Anything to consider?

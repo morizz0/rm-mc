@@ -1,0 +1,64 @@
+{
+  "name": "rm-mc",
+  "version": "0.1.0",
+  "private": true,
+  "description": "rm/mc - approval and policy layer for AI-agent payments (x402, Base Sepolia testnet only)",
+  "license": "FSL-1.1-ALv2",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "wallets": "tsx scripts/wallets.ts",
+    "balance": "tsx scripts/balance.ts",
+    "merchant": "tsx merchant-demo/server.ts",
+    "pay": "tsx scripts/pay.ts",
+    "secrets": "tsx scripts/secrets.ts",
+    "phone-setup": "tsx scripts/phone-setup.ts",
+    "mcp-smoke": "tsx scripts/mcp-smoke.ts",
+    "reconcile": "tsx scripts/reconcile.ts",
+    "rotate-secrets": "tsx scripts/rotate-secrets.ts",
+    "connect-claude-code": "tsx scripts/connect-claude-code.ts",
+    "passkey-reset": "tsx scripts/passkey-reset.ts",
+    "e2e": "tsx scripts/e2e.ts",
+    "dev": "next dev -H 0.0.0.0 -p 3000",
+    "build": "next build",
+    "start": "next start -H 0.0.0.0 -p 3000",
+    "start:tunnel": "next start -H 127.0.0.1 -p 3000",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.4.0",
+    "@simplewebauthn/browser": "14.0.0",
+    "@simplewebauthn/server": "14.1.0",
+    "@x402/core": "2.32.0",
+    "@x402/evm": "2.32.0",
+    "@x402/express": "2.32.0",
+    "@x402/fetch": "2.32.0",
+    "better-sqlite3": "13.2.0",
+    "express": "5.3.0",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "viem": "2.58.8",
+    "zod": "4.6.7"
+  },
+  "overrides": {
+    "ws": "8.23.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "9.6.0",
+    "@types/express": "5.0.6",
+    "@types/node": "24.19.4",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
+  },
+  "allowScripts": {
+    "better-sqlite3": false,
+    "esbuild": false
+  }
+}

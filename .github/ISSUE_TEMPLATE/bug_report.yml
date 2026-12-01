@@ -1,0 +1,40 @@
+name: Bug report
+description: Something does not work as described (testnet only).
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Security problem?** Do not report it here — see SECURITY.md (private reporting).
+        **Never paste secrets:** no private keys, `.env` contents, approval links, access tokens or MCP URLs.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. npm run dev
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error messages / logs (remove any secrets first)
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: rm/mc version or commit
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Operating system and Node.js version (`node --version`)
